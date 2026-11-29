@@ -4,7 +4,6 @@
 #include "../Utilities/VectorUtilities.h"
 #include <cassert>
 #include <cstddef>
-#include <iterator>
 #include <limits>
 #include <span>
 #include <type_traits>
